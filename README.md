@@ -25,6 +25,7 @@
   <img src="https://img.shields.io/badge/Core-Rust-orange?style=for-the-badge&logo=rust" alt="Rust core">
   <a href="https://github.com/futuregene/future-os/blob/main/THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/License-MIT_%2B_Apache--2.0-green?style=for-the-badge" alt="License: MIT + Apache-2.0"></a>
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/Lang-中文-red?style=for-the-badge" alt="中文"></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/Lang-T%C3%BCrk%C3%A7e-blue?style=for-the-badge" alt="Türkçe"></a>
 </p>
 
 ---
